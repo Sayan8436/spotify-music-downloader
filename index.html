@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Song Downloader</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="downloader-container">
+        <div class="logo">
+            <i class="fab fa-spotify"></i>
+            <h1>Spotify <span>Downloader</span></h1>
+        </div>
+        <p>Paste your Spotify track link below to download the MP3 file.</p>
+
+        <div class="input-group">
+            <input type="text" id="spotify-url" placeholder="https://open.spotify.com/track/..." autocomplete="off">
+            <button id="download-btn"><i class="fas fa-cloud-download-alt"></i> Fetch</button>
+        </div>
+
+        <div id="status-message" class="hidden"></div>
+        <div id="loader" class="loader hidden"></div>
+
+        <div id="result-card" class="result-card hidden">
+            <img id="track-cover" src="" alt="Track Cover">
+            <div class="track-info">
+                <h3 id="track-title">Song Title</h3>
+                <p id="track-artist">Artist Name</p>
+                <a id="save-btn" href="#" target="_blank" download><i class="fas fa-download"></i> Download MP3</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
